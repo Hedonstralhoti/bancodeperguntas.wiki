@@ -12,7 +12,7 @@ Perguntas podem ser de múltipla-escolha, abertas, ou as duas formas. Caso seja 
 
 2º Requisito - Cadastro de Nível de Classificação
 
-Devera gerar r um cadastro de nível para a classificação das perguntas: Fácil médio e difícil (fácil 0.5, médias 1.0 e difíceis 1.5). 
+Devera gerar um cadastro de nível para a classificação das perguntas: Fácil médio e difícil (fácil 0.5, médias 1.0 e difíceis 1.5). 
 
 3º Requisito - Inserção de Código-Fonte
 

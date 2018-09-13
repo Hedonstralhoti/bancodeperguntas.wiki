@@ -10,11 +10,11 @@ Devera gerar um cadastro de nível para a classificação das perguntas: Fácil 
 
 O Banco de Perguntas deve ser capaz de gerar atividades, com suporte a inserção de códigos (Marcação e fonte diferente, indentação).
 
-****4º Requisito - Escolha de Cabeçalho
+**4º Requisito - Escolha de Cabeçalho**
 
 **Haverá dois cabeçalhos padrão: um para provas, outro para atividades.**
 
-**5º Requisito - Download **
+**5º Requisito - Download**
 
 Deverá gerar um download do arquivo, no formato PDF.
 
@@ -22,7 +22,7 @@ Deverá gerar um download do arquivo, no formato PDF.
 
 Deverá ser dada a opção de escolher a dificuldade das perguntas, sendo que o usuário deverá informar a quantidade de perguntas de cada nível cadastrado(fácil, média ou difícil), sendo que as mais fáceis terão valor 0.5, médias 1.0 e difíceis 1.5. 
 
-**7º Requisito - Ordenar Perguntas por meio de Matérias e Assuntos **
+**7º Requisito - Ordenar Perguntas por meio de Matérias e Assuntos**
 
 O sistema deverá separar as perguntas por matérias e assuntos dentro destas matérias, sendo o meio de recuperação destas na formulação de provas.
 

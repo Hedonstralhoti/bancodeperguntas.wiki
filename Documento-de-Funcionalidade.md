@@ -18,6 +18,7 @@ Quando estiver editando a pergunta
 Então o sistema deve abrir como padrão 5 caixas para digitar as opções de respostas
 E caso precise, ao clicar em “+” ou “-” o sistema irá adicionar ou remover uma caixa.
 
+
 Cenário 3
 Dado que o usuário tenha selecionado “Aberta”
 Quando estiver editando a pergunta
